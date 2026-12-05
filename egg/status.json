@@ -1,10 +1,10 @@
 {
   "need": "debug",
   "why": "There are 5 bugs on her screen. Help her squash one!",
-  "next": "becomes a wise elder dev tomorrow",
+  "next": "a new egg hatches in 31 days",
   "recent": [
     "ashleymcnamara"
   ],
-  "stage": "grown-up dev",
-  "day": 30
+  "stage": "wise elder dev",
+  "day": 31
 }
